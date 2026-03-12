@@ -1,0 +1,35 @@
+# Node modules
+
+node_modules/
+
+# Environment variables
+
+.env
+
+# Logs
+
+logs
+*.log
+npm-debug.log*
+
+# Docker
+
+docker-data/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# VS Code
+
+.vscode/
+
+# Build files
+
+dist/
+build/
+
+# Coverage
+
+coverage/
